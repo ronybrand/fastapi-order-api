@@ -6,6 +6,6 @@ pytest-cov==7.1.0
 httpx2==2.18.1
 testcontainers[postgres]==4.15.0
 
-ruff==0.17.7
-mypy==2.4.1
+ruff==0.17.8
+mypy==2.5.0
 bandit==1.9.4
